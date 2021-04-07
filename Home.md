@@ -3,9 +3,9 @@ Grok is a two-dimensional, stack-based language inspired by Befunge and the Vim 
 
 ## Index
 + [Tutorial]
-+ [Command List]
++ [Instruction List]
 + [Examples]
 
 [Tutorial]: https://github.com/AMiller42/Grok-Language/wiki/Tutorial
-[Command List]: https://github.com/AMiller42/Grok-Language/wiki/Command_List
+[Instruction List]: https://github.com/AMiller42/Grok-Language/wiki/Instruction_List
 [Examples]: https://github.com/AMiller42/Grok-language/wiki/Examples
