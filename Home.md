@@ -1,5 +1,5 @@
 # Welcome to the Grok-Language wiki!
-Grok is a two-dimensional, stack-based language inspired by Befunge and the Vim editor.
+Grok is a two-dimensional, stack-based language inspired by Befunge, `><>`, and the Vim editor.
 
 ## Index
 + [Tutorial]
