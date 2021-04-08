@@ -22,10 +22,10 @@ Command | Function
 **`↑ + Z`**|Pop the value stored in the Register and output it as an integer.
 `q`|Stop execution.
 `:`|Get input from the user and push it.
-`{`|Pop a off the Document. If a is 0, rotate IP direction left (counterclockwise) 90°.
-`}`|Pop a off the Document. If a is 0, rotate IP direction right (clockwise) 90°.
-`+` `-`<br>`*` `/`<br>`%`|Addition, Subtraction, Multiplication, Division, Modulo.<br>Pop a and b off the Document, then do b *\<operator\>* a and push the result to the Document.
-`>`|Pop a and b off the Document. If b > a, push 1 to the Document, otherwise, push 0.
-`=`|Pop a and b off the Document. If b = a, push 1 to the Document, otherwise, push 0.
-`!`|Logical NOT. Pop a off the Document. If a is 0, push 1 to the Document. Otherwise, push 0.
+`{`|Pop `a` off the Document. If `a` is 0, rotate IP direction left (counterclockwise) 90°.
+`}`|Pop `a` off the Document. If `a` is 0, rotate IP direction right (clockwise) 90°.
+`+` `-`<br>`*` `/`<br>`%`|Addition, Subtraction, Multiplication, Division, Modulo.<br>Pop `a` and `b` off the Document, then do `b` *\<operator\>* `a` and push the result to the Document.
+`>`|Pop `a` and `b` off the Document. If `b > a,` push 1 to the Document, otherwise, push 0.
+`=`|Pop `a` and `b` off the Document. If `b = a,` push 1 to the Document, otherwise, push 0.
+`!`|Logical NOT. Pop `a` off the Document. If `a` is 0, push 1 to the Document. Otherwise, push 0.
 `0-9`|Push the corresponding number to the Document.
